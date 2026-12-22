@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Delete workflow runs
-        uses: Mattraks/delete-workflow-runs@v2.1.0
+        uses: Mattraks/delete-workflow-runs@v2.1.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           retain_days: 2
